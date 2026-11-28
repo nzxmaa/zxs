@@ -143,8 +143,8 @@
         } else if (manualSrc === 'slicedrive') {
             SOURCE_LIST = [buildSlicedriveUrl(videoId), buildVideyUrl(videoId), buildVideycUrl(videoId), buildAceimgUrl(videoId)];
         } else if (manualSrc === 'videyc') {
-            SOURCE_LIST = [buildquUrl(videoId), buildVideyUrl(videoId), buildVideycUrl(videoId), buildAceimgUrl(videoId)];
-        } else if (manualSrc === 'qu') {
+            SOURCE_LIST = [buildqu.axUrl(videoId), buildVideyUrl(videoId), buildVideycUrl(videoId), buildAceimgUrl(videoId)];
+        } else if (manualSrc === 'qu.ax') {
             SOURCE_LIST = [buildVideycUrl(videoId), buildSlicedriveUrl(videoId), buildVideyUrl(videoId), buildAceimgUrl(videoId)];
         } else if (manualSrc === 'aceimg') {
             SOURCE_LIST = [buildAceimgUrl(videoId), buildSlicedriveUrl(videoId), buildVideyUrl(videoId), buildVideycUrl(videoId)];
@@ -359,7 +359,7 @@
                 if (url.includes('slicedrive')) label = 'Slicedrive';
                 else if (url.includes('cdn.videy.co')) label = 'Videy';
                 else if (url.includes('videyc.net')) label = 'Videyc';
-                else if (url.includes('qu.ax')) label = 'qu';
+                else if (url.includes('qu.ax')) label = 'qu.ax';
                 else if (url.includes('aceimg.com')) label = 'Aceimg';
                 sourceTags += '<source src="' + url + '" type="video/mp4" title="' + label + '">';
             });
